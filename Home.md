@@ -8,7 +8,7 @@ We hebben alle drie samen verschillende schetsen gemaakt op papier en digitaal. 
 ### Alle schetsen die we hebben gemaakt
 
 ![schets_1](https://github.com/boudewijnbout/mijnhvastudent-companion-startpage-autonomous/blob/main/docs/Schets2.png?raw=true)
-![schets-jean](githubusercontent.com/boudewijnbout/mijnhvastudent-companion-startpage-autonomous/main/docs/schets-jean.png)
+![schets-jean](github.com/boudewijnbout/mijnhvastudent-companion-startpage-autonomous/main/docs/schets-jean.png)
 
 ## Bouwen
 We hebben eerst de taken verdeeld. Boudewijn begon met het maken van de navigatie, de banner en de main section voor de website. Jean en Shauri hebben samen een carrousel gemaakt om content erin te zetten. Dit idee hebben we uiteindelijk geschrapt omdat uiteindelijk bleek dat de content er moeilijk in ging passen, hiervoor heeft Boudewijn een goede oplossing bedacht om in plaats van de carrousel een tabs te maken waar je kan navigeren per onderwerp. 
