@@ -8,8 +8,7 @@ We hebben alle drie samen verschillende schetsen gemaakt op papier en digitaal. 
 ### Alle schetsen die we hebben gemaakt
 
 ![schets_1](https://github.com/boudewijnbout/mijnhvastudent-companion-startpage-autonomous/blob/main/docs/Schets2.png?raw=true)
-![schets-jean](githubusercontent.com/boudewijnbout/mijnhvastudent-companion-startpage-autonomous/main/docs/schets-jean.png)
-
+![schets-jean](https://raw.githubusercontent.com/boudewijnbout/mijnhvastudent-companion-startpage-autonomous/main/docs/schets-jean.png)
 ## Bouwen
 We hebben eerst de taken verdeeld. Boudewijn begon met het maken van de navigatie, de banner en de main section voor de website. Jean en Shauri hebben samen een carrousel gemaakt om content erin te zetten. Dit idee hebben we uiteindelijk geschrapt omdat uiteindelijk bleek dat de content er moeilijk in ging passen, hiervoor heeft Boudewijn een goede oplossing bedacht om in plaats van de carrousel een tabs te maken waar je kan navigeren per onderwerp. 
 Jean had een eerste versie gemaakt van de "FAQ" alleen was die niet overzichtelijk. Uiteindelijk hebben Shauri en Jean hebben samen de sectie "FAQ" gemaakt. Om dit overzichtelijk te maken hebben we een accordion gemaakt. De vragen hebben we eerst opgeschreven en door op de te vraag te klikken schuift het antwoord naar beneden. Shauri heeft de footer gemaakt in de hva huisstijl en hierbij ook social media icons toegevoegd die linken naar de accounts van de hva. Boudewijn heeft een slider gemaakt met verschillende sections die meebewegen als je met je muis naar rechts of links sleept. Voor de mobile versie van de website heeft Shauri een hamburger menu gemaakt. All deze componenten hebben samen toegevoegd en hierdoor is uiteindelijk onze eindproduct tot stand gekomen.
